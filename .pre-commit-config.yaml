@@ -44,7 +44,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/aws-cloudformation/cfn-lint
-    rev: 720c5cc3d59094baee65a6f5648c111524545061 # v1.61.0
+    rev: 46a9917e47e71def5fdbc4e95f8b63185f80a64a # v1.63.0
     hooks:
       - id: cfn-lint
         files: .*/cloudformation/.*\.yaml$
