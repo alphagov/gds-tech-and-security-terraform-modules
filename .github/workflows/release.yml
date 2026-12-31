@@ -28,7 +28,7 @@ jobs:
           echo "Module: ${MODULE}, Version: ${VERSION}"
 
   release:
-    uses: alphagov/gds-tech-and-security-github-actions/.github/workflows/terraform-module-release.yml@eff945757487b241bff7a7da6059f121530e535a
+    uses: alphagov/gds-tech-and-security-github-actions/.github/workflows/terraform-module-release.yml@69bfa03620a3803c1ff6d3610657905e3bb246f4
     name: GitHub Release
     needs: extract-module
     with:
